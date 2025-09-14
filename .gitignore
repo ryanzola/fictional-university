@@ -11,3 +11,7 @@ yarn-debug.log
 yarn-error.log
 package-lock.json
 package-lock.json.backup
+
+/index.php
+/themes/index.php
+/plugins/index.php
